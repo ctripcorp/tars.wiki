@@ -19,9 +19,14 @@
 
 [Docker Bootstrap](https://github.com/ctripcorp/tars/blob/master/README.md)
 
-部署之后，项目会启动1个tars服务实例，1个mysql实例，1个es实例，1个redis实例，以及3个测试用机实例
+成功部署之后，项目会启动：
+ * 1个tars服务实例
+ * 1个mysql实例
+ * 1个es实例
+ * 1个redis实例
+ * 3个测试用机实例
 
-es主要用户tars自身的log，redis用于支持tars使用的异步任务支持
+es 主要用于 tars 自身的 log；tars的异步任务通过 celery 实现，redis 为 celery 的 backend
 
 # FAQ
 
